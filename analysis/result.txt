@@ -1,0 +1,2517 @@
+/home/jongminkim/bkms/utils.py:32: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  df = pd.read_sql(query, conn)
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+==================================================
+2023-06-02 09:10:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 09:20:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 09:30:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 09:40:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 09:50:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 10:00:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 10:10:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 10:20:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 10:30:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 10:40:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 10:50:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 11:00:00
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 11:10:00
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 11:20:00
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 11:30:00
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 11:40:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 11:50:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 12:00:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 12:10:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 12:20:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 12:30:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 12:40:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 12:50:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 13:00:00
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 13:10:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 13:20:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 13:30:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 13:40:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 13:50:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 14:00:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 14:10:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 14:20:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 14:30:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 14:40:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 14:50:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 15:00:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 15:10:00
+
+1 Failed download:
+- 214870.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 091090.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 214310.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 15:20:00
+FAILED!
+==================================================
+
+==================================================
+2023-06-02 15:30:00
+FAILED!
+==================================================
+
+==================================================
+2023-06-05 09:00:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 09:10:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 09:20:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 09:30:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 09:40:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 09:50:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 10:00:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 10:10:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 10:20:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 10:30:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 10:40:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 10:50:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 11:00:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 11:10:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 11:20:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 11:30:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 11:40:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 11:50:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 12:00:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 12:10:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 12:20:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 12:30:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 12:40:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 12:50:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 13:00:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 13:10:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 13:20:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 13:30:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 13:40:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 13:50:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 14:00:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 14:10:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 14:20:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 14:30:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 14:40:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 14:50:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 15:00:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 15:10:00
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-05 15:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-05 15:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-07 09:00:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 09:10:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 09:20:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+
+==================================================
+2023-06-07 09:30:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 09:40:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 09:50:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 10:00:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 10:10:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 10:20:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 10:30:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 10:40:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 10:50:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 11:00:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 11:10:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 11:20:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 11:30:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 11:40:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 11:50:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 12:00:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 12:10:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 12:20:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 12:30:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 12:40:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 12:50:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 13:00:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 13:10:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 13:20:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 13:30:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 13:40:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 13:50:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 14:00:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 14:10:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 14:20:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 14:30:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 14:40:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 14:50:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 15:00:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 15:10:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 15:20:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-07 15:30:00
+
+1 Failed download:
+- 014200.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+2023-06-08 09:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 09:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 09:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 09:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 09:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 09:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 10:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 10:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 10:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 10:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 10:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 10:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 11:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 11:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 11:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 11:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 11:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 11:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 12:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 12:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 12:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 12:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 12:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 12:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 13:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 13:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 13:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 13:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 13:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 13:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 14:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 14:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 14:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 14:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 14:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 14:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 15:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 15:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 15:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-08 15:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-09 09:00:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 09:10:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 09:20:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 09:30:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 09:40:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 09:50:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 10:00:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 10:10:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 10:20:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+FAILED!
+==================================================
+
+==================================================
+2023-06-09 10:30:00
+FAILED!
+==================================================
+
+==================================================
+2023-06-09 10:40:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 10:50:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 11:00:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 11:10:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 11:20:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 11:30:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 11:40:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 11:50:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 12:00:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+/home/jongminkim/bkms/impact.py:107: RuntimeWarning: divide by zero encountered in scalar divide
+  median_multiple = volume_after_sum / median
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 12:10:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 12:20:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 12:30:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 12:40:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 12:50:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 13:00:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 13:10:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 13:20:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 13:30:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 13:40:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 13:50:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 14:00:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 14:10:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 14:20:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 14:30:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 14:40:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 14:50:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 15:00:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 15:10:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 15:20:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-09 15:30:00
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 263540.KQ: No timezone found, symbol may be delisted
+
+1 Failed download:
+- 101140.KS: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 066410.KQ: Period 'max' is invalid, must be one of ['1d', '5d']
+
+1 Failed download:
+- 117670.KQ: No data found for this date range, symbol may be delisted
+
+1 Failed download:
+- 138690.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-12 09:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 09:10:00
+
+1 Failed download:
+- 033500.KQ: No data found for this date range, symbol may be delisted
+DONE!
+==================================================
+
+==================================================
+2023-06-12 09:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 09:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 09:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 09:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 10:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 10:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 10:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 10:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 10:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 10:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 11:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 11:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 11:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 11:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 11:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 11:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 12:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 12:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 12:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 12:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 12:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 12:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 13:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 13:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 13:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 13:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 13:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 13:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 14:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 14:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 14:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 14:30:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 14:40:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 14:50:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 15:00:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 15:10:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 15:20:00
+DONE!
+==================================================
+
+==================================================
+2023-06-12 15:30:00
+DONE!
+==================================================
+
